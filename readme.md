@@ -1,0 +1,1 @@
+so this is basicallly a test file to check if the git repoo is initialized or not
